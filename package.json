@@ -1,0 +1,8 @@
+{
+  "name": "threefrogs-ptc-staging-bridge",
+  "version": "0.8.5",
+  "private": true,
+  "type": "module",
+  "scripts": {"build": "node scripts/build.mjs", "test": "node --test tests/build.test.mjs"},
+  "engines": {"node": ">=20"}
+}
